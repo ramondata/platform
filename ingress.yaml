@@ -8,7 +8,7 @@ spec:
   ingressClassName: nginx
 
   rules:
-    - host: auth.local
+    - host: auth.service
 
       http:
         paths:
@@ -22,7 +22,7 @@ spec:
                 port:
                   number: 8001
 
-    - host: flags.local
+    - host: flags.service
 
       http:
         paths:
@@ -36,7 +36,7 @@ spec:
                 port:
                   number: 8002
     
-    - host: targeting.local
+    - host: targeting.service
 
       http:
         paths:
@@ -50,7 +50,7 @@ spec:
                 port:
                   number: 8003
 
-    - host: evaluation.local
+    - host: evaluation.service
 
       http:
         paths:
@@ -63,7 +63,7 @@ spec:
 
                 port:
                   number: 8004
-    - host: analytics.local
+    - host: analytics.service
 
       http:
         paths:

@@ -6,22 +6,15 @@ metadata:
 spec:
   hard:
     # CPU total que o namespace pode usar
-    requests.cpu: "2"      # Máximo 1 CPU
-    limits.cpu: "3"        # Limite hard de 3 CPUs
+    requests.cpu: "4"      
+    limits.cpu: "6"
     
     # Memória total que o namespace pode usar
-    requests.memory: "2Gi"   # Máximo 512 MB requisitado
-    limits.memory: "4Gi"       # Limite hard de 3 GB
+    requests.memory: "4Gi"   
+    limits.memory: "9Gi"     
     
-    # Quantidade de Pods
-    pods: "10"             # Máximo 10 Pods rodando
+    # Quantidade máxima de Pods
+    pods: "18"             
     
     # PersistentVolumeClaims
-    persistentvolumeclaims: "4"  # Máximo 2 PVCs
-    
-  # Opcional: Escopo (apenas Pods com essas características)
-  # scopeSelector:
-  #   matchExpressions:
-  #   - operator: In
-  #     scopeName: PriorityClass
-  #     values: ["high", "medium"]
+    persistentvolumeclaims: "0"  #não estou usando
